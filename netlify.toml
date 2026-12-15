@@ -2,7 +2,8 @@
 # Git-based deploys ke liye (manual drag-drop me _redirects use hota hai)
 
 [build]
-  command = "npm run build"
+  base = "creatorhub-ai"
+  command = "npm ci --include=dev && npm run build"
   publish = "dist"
 
 [build.environment]
